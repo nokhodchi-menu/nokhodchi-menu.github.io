@@ -704,6 +704,9 @@ body::before {
    NOKHODCHI PREMIUM INTRO
 ================================= */
 
+
+/* ===== NOKHODCHI PREMIUM SPLASH ===== */
+
 #splash-screen {
   position: fixed;
   inset: 0;
@@ -717,44 +720,48 @@ body::before {
   z-index: 999999;
   opacity: 1;
   visibility: visible;
-  transition:
-    opacity 0.9s ease,
-    visibility 0s linear 0.9s;
+  transition: opacity 0.65s ease,
+              visibility 0s linear 0.65s;
 }
 
 #splash-logo {
   display: block;
-  width: min(88vw, 520px);
+  width: 180px !important;
+  max-width: 55vw !important;
   height: auto;
   object-fit: contain;
+
   opacity: 0;
   transform: scale(0.65);
-  animation: nokhodchiEnter 1.3s
+  filter: blur(10px) drop-shadow(0 0 0px #DDBB48);
+
+  animation: logoLuxuryIn 0.85s
     cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
 
-/* ورود لوگو */
-
-@keyframes nokhodchiEnter {
+@keyframes logoLuxuryIn {
   0% {
     opacity: 0;
     transform: scale(0.65);
-    filter: blur(12px);
+    filter: blur(10px)
+      drop-shadow(0 0 0px #DDBB48);
   }
 
   70% {
     opacity: 1;
-    filter: blur(0);
+    filter: blur(0)
+      drop-shadow(0 0 22px rgba(221,187,72,0.65));
   }
 
   100% {
     opacity: 1;
     transform: scale(1);
-    filter: blur(0);
+    filter: blur(0)
+      drop-shadow(0 0 10px rgba(221,187,72,0.2));
   }
 }
 
-/* خروج صفحه */
+/* خروج لوگو */
 
 #splash-screen.hide {
   opacity: 0;
@@ -762,22 +769,14 @@ body::before {
   pointer-events: none;
 }
 
-/* خروج لوگو */
-
 #splash-screen.hide #splash-logo {
-  animation: nokhodchiExit 0.75s ease forwards;
+  animation: logoLuxuryOut 0.6s ease forwards;
 }
 
-@keyframes nokhodchiExit {
-  from {
-    opacity: 1;
-    transform: scale(1);
-    filter: blur(0);
-  }
-
+@keyframes logoLuxuryOut {
   to {
     opacity: 0;
-    transform: scale(0.85);
+    transform: scale(0.75);
     filter: blur(8px);
   }
 }
@@ -786,62 +785,7 @@ body::before {
 
 @media (max-width: 600px) {
   #splash-logo {
-    width: 92vw;
-  }
-}
-
-/* کاهش انیمیشن برای تنظیمات دسترس‌پذیری */
-
-@media (prefers-reduced-motion: reduce) {
-  
-/* LOGO SIZE */
-#splash-logo {
-  display: block;
-  width: 280px;
-  max-width: 72vw;
-  height: auto;
-  object-fit: contain;
-  opacity: 0;
-  transform: scale(0.7);
-  animation: nokhodchiEnter 1.2s ease forwards;
-}
-
-#splash-screen {
-  position: fixed;
-  inset: 0;
-  width: 100%;
-  height: 100vh;
-  height: 100dvh;
-  background: #000;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  z-index: 999999;
-  opacity: 1;
-  visibility: visible;
-  transition: opacity 0.9s ease,
-              visibility 0s linear 0.9s;
-}
-
-#splash-screen.hide {
-  opacity: 0;
-  visibility: hidden;
-  pointer-events: none;
-}
-
-#splash-screen.hide #splash-logo {
-  animation: nokhodchiExit 0.75s ease forwards;
-}
-
-@media (max-width: 600px) {
-  #splash-logo {
-    width: 230px;
-    max-width: 72vw;
-  }
-}
-
-  #splash-screen,
-  #splash-screen.hide {
-    transition: none;
+    width: 140px !important;
+    max-width: 45vw !important;
   }
 }
