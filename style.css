@@ -789,3 +789,23 @@ body::before {
     max-width: 45vw !important;
   }
 }
+
+/* FORCE SPLASH LOGO SIZE */
+
+body #splash-screen img#splash-logo {
+    width: 110px !important;
+    max-width: 110px !important;
+    min-width: 0 !important;
+    height: auto !important;
+    max-height: 100px !important;
+    object-fit: contain !important;
+    transform-origin: center center;
+}
+
+@media (max-width: 600px) {
+    body #splash-screen img#splash-logo {
+        width: 85px !important;
+        max-width: 85px !important;
+        max-height: 80px !important;
+    }
+}
