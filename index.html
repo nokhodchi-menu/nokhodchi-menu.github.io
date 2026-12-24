@@ -826,29 +826,28 @@
   <script src="script.js"></script>
   
 
-
 <script>
-(function () {
+window.addEventListener('load', function () {
 
-  const splash = document.getElementById('splash-screen');
+    const splash = document.getElementById('splash-screen');
 
-  if (!splash) return;
+    if (!splash) return;
 
-  // نمایش لوگو فقط ۱.۵ ثانیه
-  setTimeout(function () {
-
-    splash.classList.add('hide');
-
+    // نمایش لوگو به مدت ۲.۵ ثانیه
     setTimeout(function () {
-      splash.remove();
-      document.body.style.overflow = '';
-    }, 700);
 
-  }, 1500);
+        splash.classList.add('hide');
 
-})();
+        // حذف کامل صفحه شروع
+        setTimeout(function () {
+            splash.remove();
+            document.body.style.overflow = '';
+        }, 900);
+
+    }, 2500);
+
+});
 </script>
-
 
 
 </body>
