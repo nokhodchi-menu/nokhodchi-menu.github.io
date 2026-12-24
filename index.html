@@ -824,6 +824,29 @@
 
   <!-- JAVASCRIPT -->
   <script src="script.js"></script>
+  
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+
+  const splash = document.getElementById('splash-screen');
+
+  if (!splash) return;
+
+  // مدت نمایش لوگو
+  setTimeout(function () {
+
+    splash.classList.add('hide');
+
+    // حذف کامل صفحه شروع
+    setTimeout(function () {
+      splash.remove();
+    }, 950);
+
+  }, 3000);
+
+});
+</script>
+
 
 </body>
 </html>
