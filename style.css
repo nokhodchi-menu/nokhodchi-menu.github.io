@@ -848,3 +848,16 @@ body #splash-screen img#splash-logo {
     }
 }
 
+#splash-screen {
+    background: #000 !important;
+}
+
+#splash-logo {
+    width: 110px !important;
+    height: auto !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    filter: none !important;
+    mix-blend-mode: normal !important;
+}
+
