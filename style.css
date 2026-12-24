@@ -861,3 +861,20 @@ body #splash-screen img#splash-logo {
     mix-blend-mode: normal !important;
 }
 
+/* FINAL NOKHODCHI LOGO SIZE */
+
+body #splash-screen img#splash-logo {
+    width: 230px !important;
+    max-width: 230px !important;
+    height: auto !important;
+    max-height: none !important;
+    object-fit: contain !important;
+}
+
+@media (max-width: 600px) {
+    body #splash-screen img#splash-logo {
+        width: 190px !important;
+        max-width: 190px !important;
+    }
+}
+
