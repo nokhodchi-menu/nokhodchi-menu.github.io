@@ -809,3 +809,42 @@ body #splash-screen img#splash-logo {
         max-height: 80px !important;
     }
 }
+
+/* REMOVE BLACK SQUARE AND IMAGE SHADOW */
+
+#splash-logo {
+    background: transparent !important;
+    box-shadow: none !important;
+    filter: none !important;
+    mix-blend-mode: screen;
+}
+
+/* Disable shadow during animation */
+
+@keyframes logoLuxuryIn {
+    0% {
+        opacity: 0;
+        transform: scale(0.65);
+        filter: none;
+    }
+
+    70% {
+        opacity: 1;
+        filter: none;
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1);
+        filter: none;
+    }
+}
+
+@keyframes logoLuxuryOut {
+    to {
+        opacity: 0;
+        transform: scale(0.75);
+        filter: none;
+    }
+}
+
